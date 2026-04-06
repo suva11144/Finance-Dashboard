@@ -1,0 +1,120 @@
+.fintrack-root *,
+.fintrack-root *::before,
+.fintrack-root *::after {
+  box-sizing: border-box;
+}
+
+.fintrack-root {
+  min-height: 100svh;
+  margin: 0;
+  font-family: 'Sora', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.fintrack-root input,
+.fintrack-root select,
+.fintrack-root button {
+  font-family: 'Sora', sans-serif;
+}
+
+.fintrack-mono {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.fintrack-scr::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.fintrack-scr::-webkit-scrollbar-track {
+  background: #0c1120;
+}
+
+.fintrack-scr::-webkit-scrollbar-thumb {
+  background: #1b2d45;
+  border-radius: 2px;
+}
+
+@keyframes fintrack-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fintrack-fu {
+  animation: fintrack-fade-up 0.35s ease both;
+}
+
+.fintrack-fu1 {
+  animation-delay: 0.05s;
+}
+
+.fintrack-fu2 {
+  animation-delay: 0.1s;
+}
+
+.fintrack-fu3 {
+  animation-delay: 0.15s;
+}
+
+.fintrack-fu4 {
+  animation-delay: 0.2s;
+}
+
+.fintrack-fu5 {
+  animation-delay: 0.25s;
+}
+
+.fintrack-ch {
+  transition:
+    border-color 0.18s,
+    box-shadow 0.18s,
+    background 0.18s;
+}
+
+.fintrack-ch:hover {
+  border-color: #2a4060 !important;
+  box-shadow: 0 0 0 1px #2a406044;
+}
+
+.fintrack-tr {
+  transition: background 0.12s;
+}
+
+.fintrack-tr:hover {
+  background: #111d30 !important;
+}
+
+.fintrack-ni {
+  transition: all 0.15s;
+}
+
+.fintrack-ni:hover {
+  background: rgba(245, 166, 35, 0.08) !important;
+}
+
+.fintrack-btn {
+  transition: all 0.15s;
+}
+
+.fintrack-btn:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+.fintrack-rb {
+  transition: all 0.15s;
+}
+
+.fintrack-root select {
+  color-scheme: dark;
+}
+
+.fintrack-root input[type='date'] {
+  color-scheme: dark;
+}
